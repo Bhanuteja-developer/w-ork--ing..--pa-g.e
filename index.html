@@ -1,0 +1,158 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Password Reset Successful - WorkforceOS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#d3e4fe",
+                        "outline": "#757684",
+                        "on-background": "#0b1c30",
+                        "surface-tint": "#3755c3",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#0b1c30",
+                        "surface-bright": "#f8f9ff",
+                        "secondary-container": "#6cf8bb",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-primary": "#ffffff",
+                        "secondary": "#006c49",
+                        "primary-fixed-dim": "#b8c4ff",
+                        "tertiary-container": "#6b4200",
+                        "tertiary": "#4c2e00",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "primary": "#00288e",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#cbdbf5",
+                        "inverse-surface": "#213145",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-tertiary-fixed": "#2a1700",
+                        "on-secondary-fixed-variant": "#005236",
+                        "surface-container": "#e5eeff",
+                        "secondary-fixed": "#6ffbbe",
+                        "background": "#f8f9ff",
+                        "on-secondary-fixed": "#002113",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#c4c5d5",
+                        "on-tertiary-container": "#ffa929",
+                        "inverse-primary": "#b8c4ff",
+                        "on-primary-fixed": "#001453",
+                        "surface-variant": "#d3e4fe",
+                        "tertiary-fixed": "#ffddb8",
+                        "surface": "#f8f9ff",
+                        "on-primary-fixed-variant": "#173bab",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#dce9ff",
+                        "primary-container": "#1e40af",
+                        "on-secondary-container": "#00714d",
+                        "surface-container-low": "#eff4ff",
+                        "primary-fixed": "#dde1ff",
+                        "on-surface-variant": "#444653",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-primary-container": "#a8b8ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "base": "4px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "container-max": "1280px",
+                        "xl": "40px",
+                        "gutter": "24px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["IBM Plex Sans"],
+                        "headline-lg": ["IBM Plex Sans"],
+                        "body-md": ["IBM Plex Sans"],
+                        "body-sm": ["IBM Plex Sans"],
+                        "headline-md": ["IBM Plex Sans"],
+                        "display-lg": ["IBM Plex Sans"],
+                        "headline-sm": ["IBM Plex Sans"],
+                        "label-md": ["IBM Plex Sans"],
+                        "headline-lg-mobile": ["IBM Plex Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "headline-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "label-md": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .success-pulse {
+            animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(108, 248, 187, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 20px rgba(108, 248, 187, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(108, 248, 187, 0); }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="top-0 w-full z-50 flex justify-center items-center px-gutter h-16 bg-surface border-b border-outline-variant shadow-sm fixed">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="fingerprint">fingerprint</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">WorkforceOS</span>
+</div>
+</header>
+<!-- TopAppBar Semantic Shell - Modified for transactional context (No Nav) -->
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col w-full min-h-screen pt-16">
+<!-- Top 40% Section -->
+<section class="h-[40vh] bg-primary flex flex-col items-center justify-center text-center px-gutter">
+<div class="mb-md relative flex items-center justify-center">
+<div class="absolute inset-0 bg-secondary-container rounded-full success-pulse opacity-50"></div>
+<div class="bg-secondary-container text-on-secondary-container rounded-full p-4 z-10 shadow-sm border border-secondary-fixed">
+<span class="material-symbols-outlined text-5xl" data-icon="shield_lock">shield_lock</span>
+</div>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-primary">
+      Password Reset Successful!
+    </h1>
+</section>
+<!-- Bottom 60% Section -->
+<section class="flex-grow bg-white flex flex-col items-center pt-xl px-md pb-lg">
+<div class="w-full max-w-md flex flex-col items-center text-center">
+<p class="font-body-md text-body-md text-on-surface-variant mb-xl max-w-[280px]">
+        Your account password has been safely updated. You can now use your new credentials to securely access the workforce portal.
+      </p>
+<div class="w-full">
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md py-4 px-md rounded hover:bg-primary-fixed-variant transition-colors active:scale-95 duration-150 flex items-center justify-center gap-sm shadow-sm group">
+<span class="material-symbols-outlined text-xl group-hover:-translate-x-1 transition-transform" data-icon="arrow_back">arrow_back</span>
+          BACK TO LOGIN
+        </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Suppressed BottomNavBar & SideNav - Intent is Transactional/Linear -->
+
+
+</body></html>
